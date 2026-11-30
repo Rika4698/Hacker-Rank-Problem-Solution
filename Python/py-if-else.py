@@ -8,3 +8,17 @@ if __name__ == '__main__':
         print("Weird")
     else:
         print("Not Weird")  
+
+
+
+# if condition1:
+#     # condition1 true হলে এটা হবে
+
+# elif condition2:
+#     # condition1 false কিন্তু condition2 true হলে এটা হবে
+
+# elif condition3:
+#     # আগেরগুলো false কিন্তু condition3 true হলে এটা হবে
+
+# else:
+#     # কোনো condition true না হলে এটা হব
