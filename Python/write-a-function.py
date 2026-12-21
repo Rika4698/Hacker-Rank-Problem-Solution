@@ -11,3 +11,11 @@ def is_leap(year):
 
 year = int(input())
 print(is_leap(year))
+
+
+# We will learn these Python concepts:
+# 1. Function (def)
+# 2. Boolean values (True and False)
+# 3. Modulus operator (%)
+# 4. Conditional statements (if, elif, else)
+# 5. return
