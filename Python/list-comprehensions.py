@@ -12,3 +12,12 @@ if __name__ == '__main__':
         if i + j + k != n
     ]
     print(result)
+
+# input()	User input নেয়
+# int()	Integer-এ convert করে
+# range()	Number sequence তৈরি করে
+# x + 1	x পর্যন্ত value পাওয়ার জন্য
+# !=	Not equal
+# []	List তৈরি করে
+# for	Loop চালায়
+# if	Condition check করে
